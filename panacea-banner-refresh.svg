@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102f35"/><stop offset="1" stop-color="#1d4844"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#102f35"/><stop offset=".78" stop-color="#102f35" stop-opacity=".96"/><stop offset="1" stop-color="#102f35" stop-opacity="0"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#081c1e" flood-opacity=".38"/></filter>
+  <clipPath id="screen1"><rect x="0" y="0" width="238" height="452" rx="25"/></clipPath>
+  <clipPath id="screen2"><rect x="0" y="0" width="238" height="452" rx="25"/></clipPath>
+  <clipPath id="screen3"><rect x="0" y="0" width="238" height="452" rx="25"/></clipPath>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="1095" cy="118" r="300" fill="#3f7463" opacity=".2"/>
+<circle cx="1215" cy="649" r="245" fill="#e8a943" opacity=".12"/>
+<path d="M0 602 C270 532 385 727 681 653 C908 597 1071 677 1280 605 V720 H0Z" fill="#0c292f" opacity=".6"/>
+<g fill="none" stroke="#e8a943" opacity=".42"><circle cx="836" cy="100" r="43"/><circle cx="836" cy="100" r="58"/></g>
+<text x="72" y="86" fill="#e9b95c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">PANACEA · PRODUCT CONCEPT</text>
+<text x="70" y="222" fill="#fff9e9" font-family="Georgia,serif" font-size="64" font-weight="700">A clearer picture</text>
+<text x="70" y="296" fill="#fff9e9" font-family="Georgia,serif" font-size="64" font-weight="700">before you dine.</text>
+<text x="74" y="363" fill="#d4e0d3" font-family="Arial,sans-serif" font-size="22">Restaurant discovery, with community</text>
+<text x="74" y="396" fill="#d4e0d3" font-family="Arial,sans-serif" font-size="22">food-safety signals in context.</text>
+<rect x="74" y="456" width="230" height="2" fill="#e8a943"/>
+<text x="74" y="495" fill="#f2d28a" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">DISCOVER  ·  COMPARE  ·  CONTRIBUTE</text>
+<g transform="translate(570 157) rotate(-9 119 226)" filter="url(#shadow)">
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="#f4eee1"/>
+  <g clip-path="url(#screen1)"><image href="assets/panacea-search.jpg" x="0" y="0" width="238" height="452" preserveAspectRatio="xMidYMid slice"/></g>
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="none" stroke="#fff9eb" stroke-width="3"/>
+</g>
+<g transform="translate(820 105)" filter="url(#shadow)">
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="#f4eee1"/>
+  <g clip-path="url(#screen2)"><image href="assets/panacea-home.jpg" x="0" y="0" width="238" height="452" preserveAspectRatio="xMidYMid slice"/></g>
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="none" stroke="#fff9eb" stroke-width="3"/>
+</g>
+<g transform="translate(1065 158) rotate(8 119 226)" filter="url(#shadow)">
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="#f4eee1"/>
+  <g clip-path="url(#screen3)"><image href="assets/panacea-restaurant-detail.jpg" x="0" y="0" width="238" height="452" preserveAspectRatio="xMidYMid slice"/></g>
+  <rect x="-8" y="-8" width="254" height="468" rx="34" fill="none" stroke="#fff9eb" stroke-width="3"/>
+</g>
+<g transform="translate(1160 608)"><circle r="31" fill="#e8a943"/><path d="M-12 2h24M0-10v24M-9-9l18 18M9-9L-9 9" stroke="#173b38" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
