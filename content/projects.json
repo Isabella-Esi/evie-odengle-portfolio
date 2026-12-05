@@ -136,7 +136,7 @@
     "scope": "Five core screens",
     "platform": "Mobile app concept",
     "status": "Product concept",
-    "banner": "/panacea-banner-final.svg",
+    "banner": "/panacea-banner-v2.svg",
     "challenge": "People make everyday food choices without a clear, practical way to understand local hygiene conditions. Community reports could add useful context, but only if diners can tell what those reports mean and what they do not mean.\n\nPanacea connects nearby discovery, venue details, recent reports, structured feedback and concise food-safety guidance in one mobile experience.",
     "approach": "I led UX research, product design and AI integration. The available project materials include the information-gap brief, two proto-personas, research questions and a five-screen concept. I used that foundation to shape an experience around discovery, comparison and fair community contributions.\n\nThe source does not document research methods, participant counts, validated findings, usability results or outcomes, so this case study presents the product direction without implying validation or launch impact.",
     "priorities": "Put reports in context: show recency and volume so diners can judge how much information is available.\n\nBe clear about what ratings mean: community feedback is subjective and is not an official inspection or hygiene certification.\n\nEncourage useful, fair contributions: structure reports around visit timing and specific observations.\n\nMake food-safety guidance practical: offer concise educational information without diagnosing or replacing public-health advice.\n\nKeep the MVP focused: support the core path from finding a venue to understanding signals and sharing feedback.",
