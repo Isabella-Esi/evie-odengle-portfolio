@@ -109,3 +109,7 @@
 .cms-project-stamp{font:600 clamp(1.35rem,3vw,2.4rem)/1 var(--serif);letter-spacing:-.04em;text-shadow:0 2px 16px rgba(0,0,0,.28)}
 .cms-project-view{font:500 .58rem var(--mono);text-transform:uppercase;letter-spacing:.08em;border:1px solid rgba(255,255,255,.65);border-radius:99px;padding:.5rem .65rem;white-space:nowrap}
 @media(max-width:680px){.cms-project-visual{padding:1rem}.cms-project-view{font-size:.5rem;padding:.42rem .5rem}}
+
+
+/* Keep CMS project banners fully visible in work cards. */
+.cms-project-visual{height:auto;aspect-ratio:16/9;background-size:100% 100%,contain}
