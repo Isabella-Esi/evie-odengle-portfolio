@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <title>HealthHub interactive prototype — Evie Odengle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prototype.css" />
+</head>
+<body>
+  <main class="prototype-shell">
+    <header class="prototype-topbar"><a class="prototype-brand" href="index.html">evie<span>✳</span> / HealthHub</a><div class="prototype-controls"><button class="prototype-control" id="prototype-back" type="button">← Back</button><button class="prototype-control" id="prototype-restart" type="button">Restart</button><span class="prototype-control" id="prototype-step-count" aria-live="polite"></span></div></header>
+    <section class="prototype-stage" aria-label="Interactive HealthHub prototype">
+      <div class="prototype-context"><p class="eyebrow">HEALTHHUB · PATIENT CARE</p><h1 id="prototype-title"></h1><p id="prototype-copy"></p><div class="prototype-progress" id="prototype-progress" aria-label="Prototype steps"></div></div>
+      <div class="prototype-device-wrap"><div class="prototype-device" id="prototype-stage"></div></div>
+    </section>
+    <footer class="prototype-footer"><span class="prototype-help">Concept prototype with illustrative appointments and sample profiles. It does not provide medical advice or book real care.</span><a href="healthhub-case-study.html">Back to case study ↗</a><a href="https://www.figma.com/design/US45zZde7RqTFbJFDljH1f/Designs?node-id=2015-2" target="_blank" rel="noreferrer">View design file ↗</a></footer>
+  </main>
+  <script>
+    window.prototypeConfig={steps:[
+      {title:"Start from the patient home",copy:"Choose Find care to begin a patient journey through the designed screens.",image:"assets/healthhub-home.jpg",alt:"HealthHub patient home screen",width:390,height:672,hotspots:[{label:"Find care",x:25,y:316,w:340,h:122,to:1}]},
+      {title:"Find care that fits",copy:"Review a sample clinician result and continue to the profile before deciding to book.",image:"assets/healthhub-find-care.jpg",alt:"HealthHub find care screen",width:390,height:568,hotspots:[{label:"Open Dr Amina Bello's sample profile",x:25,y:342,w:340,h:126,to:2}]},
+      {title:"Review a clinician profile",copy:"See care approach, visit options and availability together. Profile, credentials and fees are illustrative.",image:"assets/healthhub-clinician-profile.jpg",alt:"HealthHub clinician profile screen",width:390,height:742,hotspots:[{label:"Choose a visit",x:25,y:658,w:340,h:52,to:3}]},
+      {title:"Choose an appointment",copy:"The concept keeps date, time and illustrative fee visible before the next booking step.",image:"assets/healthhub-booking.jpg",alt:"HealthHub appointment booking screen",width:390,height:650,hotspots:[{label:"Continue to visit preparation",x:25,y:566,w:340,h:52,to:4}]},
+      {title:"Prepare for the visit",copy:"Optional sharing and emergency-care boundaries are made visible before the appointment is reviewed.",image:"assets/healthhub-preparation.jpg",alt:"HealthHub visit preparation screen",width:390,height:653,hotspots:[{label:"Review appointment",x:25,y:569,w:340,h:52,to:5}]},
+      {title:"See the booking summary",copy:"The confirmation brings appointment details and next steps into one place. Tap the visit-day card to continue the demo.",image:"assets/healthhub-confirmed.jpg",alt:"HealthHub booking confirmation screen",width:390,height:727,hotspots:[{label:"Open visit-day details",x:25,y:349,w:340,h:122,to:6}]},
+      {title:"Get ready to join",copy:"The consultation screen keeps the join action explicit and includes audio-only and emergency guidance.",image:"assets/healthhub-consultation.jpg",alt:"HealthHub virtual consultation screen",width:390,height:584,hotspots:[{label:"Join consultation",x:25,y:500,w:340,h:52,to:7}]},
+      {title:"Continue care after the visit",copy:"A clinician-authored summary, follow-up and medicine instructions complete the end-to-end care journey.",image:"assets/healthhub-visit-summary.jpg",alt:"HealthHub visit summary screen",width:390,height:736,hotspots:[]}
+    ]};
+  </script>
+  <script src="prototype-player.js"></script>
+</body>
+</html>
+

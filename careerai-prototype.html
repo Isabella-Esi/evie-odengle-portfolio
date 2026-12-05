@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <title>CareerAI interactive prototype — Evie Odengle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prototype.css" />
+  <style>.careerai-prototype{--proto-green:#5346e8;--proto-blue:#5346e8;--proto-yellow:#ffe17a}.careerai-prototype .prototype-brand span{color:#5346e8}.careerai-prototype .prototype-hotspot:after{background:#ffe17a}.careerai-prototype .prototype-step-dot[aria-current=true]{background:#5346e8}.careerai-prototype .prototype-progress{flex-wrap:wrap;max-width:330px}</style>
+</head>
+<body class="careerai-prototype">
+  <main class="prototype-shell">
+    <header class="prototype-topbar"><a class="prototype-brand" href="index.html">evie<span>✳</span> / CareerAI</a><div class="prototype-controls"><button class="prototype-control" id="prototype-back" type="button">← Back</button><button class="prototype-control" id="prototype-restart" type="button">Home</button><span class="prototype-control" id="prototype-step-count" aria-live="polite"></span></div></header>
+    <section class="prototype-stage" aria-label="Interactive CareerAI MVP prototype">
+      <div class="prototype-context"><p class="eyebrow">CAREERAI · MOBILE CAREER COMPANION</p><h1 id="prototype-title"></h1><p id="prototype-copy"></p><div class="prototype-progress" id="prototype-progress" aria-label="Jump to a project screen"></div></div>
+      <div class="prototype-device-wrap"><div class="prototype-device" id="prototype-stage"></div></div>
+    </section>
+    <footer class="prototype-footer"><span class="prototype-help">Concept prototype. Names, CV details, job listings and AI feedback are illustrative. Suggestions stay editable and do not predict hiring outcomes.</span><a href="careerai-case-study.html">Back to case study ↗</a><a href="https://www.figma.com/design/ZcU2VuYjJGvfp6VeVTEcx6/Capstone-Project--Evie-Odengle" target="_blank" rel="noreferrer">View design file ↗</a></footer>
+  </main>
+  <script>
+    window.prototypeConfig={steps:[
+      {title:"Your career, in one place",copy:"The home screen offers direct paths to role discovery, interview practice, applications and your profile. Tap a highlighted target or use the screen map to explore.",image:"assets/careerai-home.jpg",alt:"CareerAI home with role search, interview practice and bottom navigation",width:375,height:853,hotspots:[{label:"Browse job recommendations",x:16,y:278,w:343,h:81,to:1},{label:"Open interview practice",x:16,y:371,w:343,h:81,to:4},{label:"Open a recommended role",x:16,y:529,w:343,h:184,to:2},{label:"Open CV and career profile",x:303,y:825,w:60,h:38,to:11},{label:"Track applications",x:225,y:825,w:68,h:38,to:10}]},
+      {title:"Explore relevant roles",copy:"Review sample roles with visible match context and a plain-language reason. A match is guidance, not a hiring prediction.",image:"assets/careerai-jobs.jpg",alt:"CareerAI recommendations list with match labels and reasons",width:375,height:853,hotspots:[{label:"Open Senior Product Designer details",x:17,y:175,w:341,h:171,to:2},{label:"Return to home",x:0,y:825,w:76,h:38,to:0},{label:"Open interview practice",x:116,y:825,w:76,h:38,to:4},{label:"Track applications",x:224,y:825,w:72,h:38,to:10},{label:"Open profile",x:300,y:825,w:73,h:38,to:11}]},
+      {title:"Understand why a role may fit",copy:"Role details keep the recommendation rationale and next steps together. Explore the rest of the MVP from the persistent navigation.",image:"assets/careerai-job-detail.jpg",alt:"CareerAI job detail screen",width:375,height:853,hotspots:[{label:"Track this role in applications",x:20,y:755,w:335,h:56,to:10},{label:"Return to recommendations",x:0,y:0,w:70,h:94,to:1}]},
+      {title:"Keep the next step yours",copy:"The product keeps application stages and follow-ups visible while the person updates progress manually.",image:"assets/careerai-applications.jpg",alt:"CareerAI application tracker",width:375,height:853,hotspots:[{label:"Return to home",x:0,y:825,w:76,h:38,to:0},{label:"Open job recommendations",x:76,y:825,w:74,h:38,to:1},{label:"Practice for an interview",x:150,y:825,w:75,h:38,to:4},{label:"Open profile and CV",x:300,y:825,w:75,h:38,to:11}]},
+      {title:"Choose how to practise",copy:"Start with a behavioural or portfolio question format. The practice flow frames feedback as coaching and keeps it optional.",image:"assets/careerai-practice-setup.jpg",alt:"CareerAI interview practice setup",width:375,height:853,hotspots:[{label:"Start interview practice",x:16,y:760,w:343,h:62,to:5},{label:"Return to home",x:0,y:825,w:76,h:38,to:0}]},
+      {title:"Work through a question",copy:"Answer a sample interview prompt at your own pace, then review the AI-generated coaching feedback.",image:"assets/careerai-practice-question.jpg",alt:"CareerAI practice interview question",width:375,height:853,hotspots:[{label:"Review coaching feedback",x:16,y:755,w:343,h:62,to:6}]},
+      {title:"Review supportive feedback",copy:"Feedback is presented as a draft for reflection, with a clear note that it is not a hiring score or professional assessment.",image:"assets/careerai-practice-feedback.jpg",alt:"CareerAI practice feedback screen",width:375,height:853,hotspots:[{label:"Finish practice session",x:16,y:788,w:343,h:55,to:7}]},
+      {title:"Finish with a next step",copy:"The completion screen closes the loop and invites the person to try another practice session or return to their search.",image:"assets/careerai-practice-complete.jpg",alt:"CareerAI practice completion screen",width:375,height:853,hotspots:[{label:"Return to home",x:0,y:825,w:76,h:38,to:0},{label:"Browse roles",x:76,y:825,w:74,h:38,to:1},{label:"Track applications",x:224,y:825,w:76,h:38,to:3}]},
+      {title:"Start with your CV",copy:"The profile provides an entry point to upload a CV and get a structured first pass before editing or sharing anything.",image:"assets/careerai-cv-upload.jpg",alt:"CareerAI CV upload screen",width:375,height:853,hotspots:[{label:"Continue to CV analysis",x:16,y:755,w:343,h:62,to:9},{label:"Return to home",x:0,y:0,w:65,h:92,to:0}]},
+      {title:"See a structured CV review",copy:"The analysis groups strengths and possible improvements. Every AI-generated suggestion is labelled as a draft and should be reviewed by the person.",image:"assets/careerai-cv-results.jpg",alt:"CareerAI CV analysis with summary and three suggestions",width:375,height:1129,hotspots:[{label:"Review the suggested CV edits",x:20,y:585,w:335,h:150,to:9},{label:"Open profile",x:300,y:1090,w:75,h:38,to:11}]},
+      {title:"Review before applying changes",copy:"Suggestions are individually inspectable and editable. The prototype illustrates a reversible workflow, not automatic CV submission.",image:"assets/careerai-cv-review.jpg",alt:"CareerAI review of an individual CV suggestion",width:375,height:853,hotspots:[{label:"Return to CV analysis",x:0,y:0,w:65,h:92,to:8},{label:"Open profile and CV",x:300,y:825,w:75,h:38,to:11}]},
+      {title:"Keep your profile in your hands",copy:"Career preferences and the uploaded CV sit together. Privacy and personalisation are exposed as settings the user can revisit.",image:"assets/careerai-profile.jpg",alt:"CareerAI profile with preferences, uploaded CV and privacy settings",width:375,height:853,hotspots:[{label:"Open uploaded CV",x:20,y:490,w:335,h:121,to:8},{label:"Return to home",x:0,y:815,w:76,h:38,to:0},{label:"Browse jobs",x:76,y:815,w:74,h:38,to:1},{label:"Practice interviews",x:150,y:815,w:75,h:38,to:4},{label:"Track applications",x:225,y:815,w:75,h:38,to:3}]}
+    ]};
+  </script>
+  <script src="prototype-player.js"></script>
+</body>
+</html>
+

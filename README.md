@@ -22,3 +22,4 @@ This static site can be hosted on GitHub Pages, Netlify, or another static host.
 ## Current state
 
 This is a first draft. The project cards are still being refined from the Figma source files, and no unverified outcome metrics are presented.
+

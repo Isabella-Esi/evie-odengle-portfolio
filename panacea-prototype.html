@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f2e8" />
+  <title>Panacea interactive prototype — Evie Odengle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prototype.css" />
+</head>
+<body>
+  <main class="prototype-shell">
+    <header class="prototype-topbar"><a class="prototype-brand" href="index.html">evie<span>✳</span> / Panacea</a><div class="prototype-controls"><button class="prototype-control" id="prototype-back" type="button">← Back</button><button class="prototype-control" id="prototype-restart" type="button">Restart</button><span class="prototype-control" id="prototype-step-count" aria-live="polite"></span></div></header>
+    <section class="prototype-stage" aria-label="Interactive Panacea prototype">
+      <div class="prototype-context"><p class="eyebrow">PANACEA · FOOD-SAFETY DISCOVERY</p><h1 id="prototype-title"></h1><p id="prototype-copy"></p><div class="prototype-progress" id="prototype-progress" aria-label="Prototype steps"></div></div>
+      <div class="prototype-device-wrap"><div class="prototype-device" id="prototype-stage"></div></div>
+    </section>
+    <footer class="prototype-footer"><span class="prototype-help">Concept prototype. Place listings, review counts and ratings are illustrative community content, not official hygiene certification.</span><a href="panacea-case-study.html">Back to case study ↗</a><a href="https://www.figma.com/design/aS2c1udhgVFxYnB6TplVuV/Mobile-app?node-id=4026-2419" target="_blank" rel="noreferrer">View design file ↗</a></footer>
+  </main>
+  <script>
+    window.prototypeConfig={steps:[
+      {title:"Explore nearby places",copy:"Start with community favourites and a clear reminder that reports are helpful signals, not certification.",image:"assets/panacea-home.jpg",alt:"Panacea explore home screen",width:390,height:844,hotspots:[{label:"Search places",x:24,y:166,w:342,h:48,to:1},{label:"Open The Garden Table sample listing",x:24,y:390,w:342,h:208,to:2},{label:"Read about food-safety signals",x:24,y:618,w:342,h:72,to:4}]},
+      {title:"Search with context",copy:"Filter nearby results and open a sample venue to see dated community signals and report context.",image:"assets/panacea-search.jpg",alt:"Panacea search and filters screen",width:390,height:844,hotspots:[{label:"Open The Garden Table search result",x:24,y:318,w:342,h:112,to:2}]},
+      {title:"Compare the venue details",copy:"The page separates community reports from verified inspections and shows when the sample signal was updated.",image:"assets/panacea-restaurant-detail.jpg",alt:"Panacea restaurant detail screen",width:390,height:844,hotspots:[{label:"Share your experience",x:24,y:724,w:342,h:34,to:3}]},
+      {title:"Write a fair visit report",copy:"The review flow asks for a visit date and specific observations, with moderation and privacy guidance.",image:"assets/panacea-review.jpg",alt:"Panacea write a review screen",width:390,height:844,hotspots:[{label:"Submit review for moderation",x:24,y:728,w:342,h:32,to:5}]},
+      {title:"Learn the food-safety basics",copy:"A short, sourced guide supports safer everyday choices without diagnosing illness or certifying venues.",image:"assets/panacea-guide.jpg",alt:"Panacea food-safety article screen",width:390,height:844,hotspots:[{label:"Return to explore",x:14,y:766,w:362,h:62,to:0}]},
+      {title:"Review sent for moderation",copy:"A contribution receives a clear next step: review before publishing, with a reminder that community reports are not official inspections.",success:true,hotspots:[]}
+    ]};
+  </script>
+  <script src="prototype-player.js"></script>
+</body>
+</html>
+

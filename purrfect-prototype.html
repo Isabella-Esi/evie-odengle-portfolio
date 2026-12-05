@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fffaf3" />
+  <title>Purrfect Pals interactive prototype — Evie Odengle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prototype.css" />
+  <style>
+    .purrfect-prototype{--proto-green:#3b9ce8;--proto-blue:#3b9ce8;--proto-yellow:#ffd166}
+    .purrfect-prototype .prototype-brand span{color:#3b9ce8}
+    .purrfect-prototype .prototype-hotspot:after{background:#ffd166}
+    .purrfect-prototype .prototype-step-dot[aria-current=true]{background:#3b9ce8}
+    .purrfect-prototype .prototype-device{border-color:#283445}
+    .purrfect-prototype .prototype-progress{flex-wrap:wrap;max-width:330px}
+  </style>
+</head>
+<body class="purrfect-prototype">
+  <main class="prototype-shell">
+    <header class="prototype-topbar"><a class="prototype-brand" href="index.html">evie<span>✳</span> / Purrfect Pals</a><div class="prototype-controls"><button class="prototype-control" id="prototype-back" type="button">← Back</button><button class="prototype-control" id="prototype-restart" type="button">Home</button><span class="prototype-control" id="prototype-step-count" aria-live="polite"></span></div></header>
+    <section class="prototype-stage" aria-label="Interactive Purrfect Pals MVP prototype">
+      <div class="prototype-context"><p class="eyebrow">PURRFECT PALS · PET CARE COMPANION</p><h1 id="prototype-title"></h1><p id="prototype-copy"></p><div class="prototype-progress" id="prototype-progress" aria-label="Jump to a project screen"></div></div>
+      <div class="prototype-device-wrap"><div class="prototype-device" id="prototype-stage"></div></div>
+    </section>
+    <footer class="prototype-footer"><span class="prototype-help">Concept prototype. Pet profiles, clinic listings and products use illustrative sample content. It does not provide veterinary advice.</span><a href="purrfect-pals-case-study.html">Back to case study ↗</a><a href="https://www.figma.com/design/0X2i1dGUFq9YpUmku16C2E/HI-FI" target="_blank" rel="noreferrer">View design file ↗</a></footer>
+  </main>
+  <script>
+    const nav = (active) => [
+      {label:"Vet help",x:0,to:1},{label:"Shop",x:86,to:2},{label:"Home",x:164,to:0},{label:"Community",x:246,to:3},{label:"To-do",x:333,to:4}
+    ].map(n=>({label:`Open ${n.label}`,x:n.x,y:846,w:n.x===333?97:86,h:65,to:n.to}));
+    window.prototypeConfig={steps:[
+      {title:"A happier day starts here",copy:"Start with today’s care, then jump into vet support, shopping, rescue listings, routines or a pet profile. Tap any glowing target or use the screen map to move around.",image:"assets/purrfect-home.jpg",alt:"Purrfect Pals home with pet profiles, care progress, quick actions and bottom navigation",width:430,height:932,hotspots:[{label:"Open Chip’s care plan",x:24,y:351,w:382,h:177,to:4},{label:"Book a vet visit",x:24,y:588,w:182,h:82,to:1},{label:"Add a care reminder",x:218,y:588,w:188,h:82,to:4},{label:"Explore rescue listings",x:24,y:690,w:382,h:127,to:3},{label:"Open pet profile",x:24,y:230,w:382,h:95,to:5},...nav(0)]},
+      {title:"Find trusted vet support",copy:"Browse sample nearby clinics and see an urgent-help reminder. Clinic cards are examples; use this flow to explore the pet-care MVP, not to seek real-time medical care.",image:"assets/purrfect-vet.jpg",alt:"Purrfect Pals vet finder with sample clinic listings and urgent care guidance",width:430,height:932,hotspots:[{label:"View Paws & Care Veterinary",x:24,y:416,w:382,h:127,to:5},{label:"View Kindred Animal Clinic",x:24,y:557,w:382,h:128,to:5},...nav(1)]},
+      {title:"Explore everyday essentials",copy:"Food, care, toys and travel categories bring pet supplies into one playful storefront. Product names and prices are illustrative sample data.",image:"assets/purrfect-shop.jpg",alt:"Purrfect Pals shop with sample categories and four illustrative products",width:430,height:932,hotspots:[{label:"Browse sample pet essentials",x:24,y:383,w:382,h:432,to:5},...nav(2)]},
+      {title:"Meet a pet near you",copy:"The community area highlights rescue listings and encourages thoughtful discovery. Listings shown are sample content, not live adoption offers.",image:"assets/purrfect-community.jpg",alt:"Purrfect Pals community screen with rescue listings",width:430,height:932,hotspots:[{label:"Explore a rescue listing",x:24,y:276,w:382,h:425,to:5},...nav(3)]},
+      {title:"Keep routines gentle and visible",copy:"Care tasks turn recurring needs into manageable steps. Open a routine to see its related pet record, or switch to another part of the app in the bottom bar.",image:"assets/purrfect-routines.jpg",alt:"Purrfect Pals to-do screen with pet care reminders",width:430,height:932,hotspots:[{label:"Review a care routine",x:24,y:340,w:382,h:235,to:5},...nav(4)]},
+      {title:"A profile for every pal",copy:"Pet profiles bring a companion’s care details and next steps together. The sample record shows how the other product areas connect back to an individual pet.",image:"assets/purrfect-profile.jpg",alt:"Purrfect Pals pet profile and care record",width:430,height:932,hotspots:[{label:"Open the next care task",x:24,y:370,w:382,h:145,to:4},{label:"Find veterinary support",x:24,y:555,w:382,h:110,to:1},...nav(5)]}
+    ]};
+  </script>
+  <script src="prototype-player.js"></script>
+</body>
+</html>
+
