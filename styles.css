@@ -100,3 +100,5 @@
 }
 
 
+
+.wordmark{display:inline-flex;align-items:center;gap:.2em}.brand-mark{display:block;width:1.5em;height:1.05em;object-fit:contain;flex:0 0 auto}

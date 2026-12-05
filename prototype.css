@@ -7,3 +7,5 @@
 @keyframes target-pulse{0%,100%{box-shadow:0 2px 10px rgba(32,37,31,.22),0 0 0 0 rgba(255,210,87,.55)}50%{box-shadow:0 2px 10px rgba(32,37,31,.22),0 0 0 7px rgba(255,210,87,0)}}
 @media(prefers-reduced-motion:reduce){.prototype-screen,.prototype-hotspot:after{animation:none}}
 
+
+.prototype-brand{display:inline-flex;align-items:center;gap:.22em}.prototype-brand .brand-mark{display:block;width:1.5em;height:1.05em;object-fit:contain;flex:0 0 auto}
