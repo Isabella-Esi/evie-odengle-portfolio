@@ -1,25 +1,28 @@
 # Evie Odengle Portfolio
 
-A small, dependency-free portfolio website for Evie Odengle. It is built with HTML, CSS and plain JavaScript so project stories, links, and images can be changed directly.
+A dependency-free portfolio built with HTML, CSS and plain JavaScript. The site includes case studies and in-browser interactive prototypes for CareerAI, HealthHub, Panacea and Purrfect Pals.
 
 ## Preview
 
-Open `index.html` in a browser. The stylesheet, script and illustration assets are stored alongside it.
+Open `index.html` in a browser. The site has no build step or package installation.
 
 ## Update the site
 
-- Main copy, sections and project cards: `index.html`
-- Visual style and responsive layout: `styles.css`
-- Small page behavior: `script.js`
-- Portrait illustrations: `assets/evie-mascot.png` (clinical) and `assets/evie-designer.png` (product designer)
+- Homepage copy and project cards: `index.html`
+- Case study pages: `careerai-case-study.html`, `healthhub-case-study.html`, `panacea-case-study.html`, `purrfect-pals-case-study.html`
+- Browser prototypes: matching `*-prototype.html` pages
+- Visual style: `styles.css`, `case-study.css`, `prototype.css`
+- Shared prototype interactions and click cues: `prototype-player.js`
+- Project screen images: `assets/`
+- Evie character illustrations: `assets/evie-mascot.png` (scrubs) and `assets/evie-designer.png` (designing)
 
-Keep new case study claims tied to documented work. Add outcomes only when they are supported by evidence and approved for public sharing.
+Keep case study claims tied to documented work. Add outcomes only when supported by evidence and approved for public sharing. Prototype listings and sample content are illustrative.
 
 ## Hosting
 
-This static site can be hosted on GitHub Pages, Netlify, or another static host. For GitHub Pages, publish the repository root from the `main` branch in the repository's Pages settings. The site has no build step or package installation.
+The static site can run on GitHub Pages, Netlify or another static host. For GitHub Pages, publish the repository root from the `main` branch. The site has no build step.
 
 ## Current state
 
-This is a first draft. The project cards are still being refined from the Figma source files, and no unverified outcome metrics are presented.
+All four case studies link to browser-based prototypes. Highlighted tap targets signal interactive areas; each prototype also has a screen map for direct navigation. Screens are concept work, not live services.
 
