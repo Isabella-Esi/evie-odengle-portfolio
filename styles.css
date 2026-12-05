@@ -100,5 +100,12 @@
 }
 
 
-
 .wordmark{display:inline-flex;align-items:center;gap:.2em}.brand-mark{display:block;width:1.5em;height:1.05em;object-fit:contain;flex:0 0 auto}
+
+/* Portfolio projects are managed as content; the banner itself becomes each card's cover. */
+.cms-project-visual{position:relative;isolation:isolate;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;padding:1.4rem;background:#d8ddcf center/cover no-repeat;background-image:linear-gradient(180deg,rgba(23,30,25,.04) 28%,rgba(23,30,25,.75)),var(--project-image);color:#fffdf7;overflow:hidden}
+.cms-project-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(117,73,89,.09),transparent 50%);z-index:-1}
+.cms-project-visual .visual-index{position:absolute;top:1.1rem;left:1.2rem;color:#fffdf7;background:rgba(32,37,31,.52);padding:.3rem .48rem;border-radius:99px;font: .58rem var(--mono)}
+.cms-project-stamp{font:600 clamp(1.35rem,3vw,2.4rem)/1 var(--serif);letter-spacing:-.04em;text-shadow:0 2px 16px rgba(0,0,0,.28)}
+.cms-project-view{font:500 .58rem var(--mono);text-transform:uppercase;letter-spacing:.08em;border:1px solid rgba(255,255,255,.65);border-radius:99px;padding:.5rem .65rem;white-space:nowrap}
+@media(max-width:680px){.cms-project-visual{padding:1rem}.cms-project-view{font-size:.5rem;padding:.42rem .5rem}}

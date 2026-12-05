@@ -1,0 +1,111 @@
+media:
+  - name: project-images
+    label: Project images
+    icon: Image01
+    input: assets/uploads
+    output: /assets/uploads
+    categories: [image]
+    rename: safe
+
+content:
+  - name: projects
+    label: Portfolio projects
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - name: slug
+        label: Project URL name
+        type: string
+        required: true
+      - name: title
+        label: Project name
+        type: string
+        required: true
+      - name: category
+        label: Project category
+        type: string
+        required: true
+      - name: featuredOrder
+        label: Homepage order
+        type: number
+        required: true
+      - name: published
+        label: Show on portfolio
+        type: boolean
+      - name: summary
+        label: Homepage summary
+        type: text
+        required: true
+      - name: heroHeadline
+        label: Case study headline
+        type: string
+        required: true
+      - name: intro
+        label: Case study introduction
+        type: text
+        required: true
+      - name: role
+        label: Role
+        type: string
+      - name: responsibilities
+        label: Responsibilities
+        type: string
+      - name: scope
+        label: Scope
+        type: string
+      - name: platform
+        label: Platform
+        type: string
+      - name: status
+        label: Status
+        type: string
+      - name: banner
+        label: Project banner
+        type: image
+        options:
+          media: project-images
+      - name: challenge
+        label: The challenge
+        type: text
+      - name: approach
+        label: My approach
+        type: text
+      - name: priorities
+        label: Design priorities
+        type: text
+      - name: screens
+        label: Selected screens
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Screen image
+            type: image
+            options:
+              media: project-images
+          - name: alt
+            label: Image description
+            type: string
+          - name: caption
+            label: Screen caption
+            type: string
+      - name: prototypePath
+        label: Prototype page or link
+        type: string
+      - name: prototypeTitle
+        label: Prototype section heading
+        type: string
+      - name: prototypeIntro
+        label: Prototype instructions
+        type: text
+      - name: evidence
+        label: Evidence and scope
+        type: text
+      - name: safetyNote
+        label: Important context or caveat
+        type: text
+
+settings:
+  content:
+    merge: true
