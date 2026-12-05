@@ -2,8 +2,8 @@ media:
   - name: project-images
     label: Project images
     icon: Image01
-    input: assets/uploads
-    output: /assets/uploads
+    input: .
+    output: /
     categories: [image]
     rename: safe
 
