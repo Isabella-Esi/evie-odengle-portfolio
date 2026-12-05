@@ -1,54 +1,166 @@
 [
   {
-    "slug":"careerai","title":"CareerAI","category":"Career growth · AI","featuredOrder":1,"published":true,
-    "summary":"A career companion connecting CV feedback, explainable job recommendations, interview practice and application tracking in one guided experience.",
-    "heroHeadline":"A clearer next step.","intro":"A mobile career companion concept that connects CV insight, role discovery, interview practice and application tracking into a guided workflow.",
-    "role":"Lead product designer","responsibilities":"UX research · Product design · AI integration","scope":"End-to-end mobile MVP concept","platform":"Mobile app","status":"Concept prototype","banner":"/careerai-banner.jpg",
-    "challenge":"Job seeking is a workflow, not a single screen. People may move between CV edits, role comparisons, interview preparation and application follow-up without a shared view of what to do next.\n\nCareerAI brings these activities into one mobile companion, with AI support shaped to inform decisions while leaving the person in control.",
-    "approach":"Evie led the UX research, product design and AI integration. The source file documents six semi-structured interviews and six qualitative themes, alongside detailed onboarding, CV, job, practice, application and profile flows.\n\nThe design organizes that breadth around a few repeatable actions: understand your profile, review suggestions, explore roles, practise and follow through.",
-    "priorities":"AI suggestions stay drafts: people can inspect and edit CV guidance before choosing to keep it.\n\nRecommendations need context: match reasons appear with role suggestions so a score is not the only explanation.\n\nPractice is coaching: feedback supports reflection and is not framed as a hiring prediction.\n\nPeople stay in the loop: application stages and follow-ups are updated by the person.",
-    "screens":[{"image":"/assets/careerai-home.jpg","alt":"CareerAI home and next steps","caption":"Home + next steps"},{"image":"/assets/careerai-jobs.jpg","alt":"CareerAI job recommendations","caption":"Role recommendations"},{"image":"/assets/careerai-cv-results.jpg","alt":"CareerAI CV analysis results","caption":"CV analysis"}],
-    "prototypePath":"careerai-prototype.html","prototypeTitle":"Explore the MVP","prototypeIntro":"Choose a path from home and move through the actual exported product screens in your browser.",
-    "evidence":"Project documentation records six semi-structured interviews, six qualitative themes and detailed journeys across onboarding, CV guidance, jobs, practice, applications and profile. This case study focuses on the design decisions and product flows; it does not claim validation, launch or impact results.",
-    "safetyNote":"AI generated content is a concept feature. Review it carefully; the prototype does not access real CVs, recommend real jobs or predict interview outcomes. Sample names, CV data, job listings and practice feedback are illustrative."
+    "slug": "careerai",
+    "title": "CareerAI",
+    "category": "Career growth · AI",
+    "featuredOrder": 1,
+    "published": true,
+    "summary": "A guided career workflow that connects CV feedback, explainable role matches, interview practice and application follow-through in one mobile experience.",
+    "heroHeadline": "Turn a job search into a clear next step.",
+    "intro": "CareerAI is a mobile career companion that brings CV insight, role discovery, interview practice and application tracking into one guided workflow. I led the product from research through experience design, with AI support built around clarity and user control.",
+    "role": "Lead product designer",
+    "responsibilities": "UX research · Product design · AI integration",
+    "scope": "End-to-end mobile MVP concept",
+    "platform": "Mobile app",
+    "status": "Concept prototype",
+    "banner": "//careerai-banner.jpg",
+    "challenge": "Searching for work is a chain of decisions: which roles fit, how to translate experience, what to change in a CV, how to prepare, and how to keep applications moving. When those steps live in separate tools, it is hard to see where to focus or what to do next.\n\nCareerAI explores a connected mobile workflow that helps people move from understanding their experience to taking a considered next step.",
+    "approach": "I led the UX research, product design and AI integration. I reviewed LinkedIn, Jobberman and Teal, then conducted six semi-structured interviews with recent graduates and early- to mid-career professionals. The conversations explored search habits, role evaluation, CV tailoring, interview preparation, application tracking and trust in AI.\n\nSix themes shaped the experience: people need better decisions, match explanations, less task switching, help translating transferable skills, job-specific practice and control over AI suggestions. I organized the mobile journey into five steps: set up, review, explore, practise and track.",
+    "priorities": "Explain the match: show why a role may fit and where experience gaps remain, so a score never has to speak alone.\n\nKeep AI under review: suggestions remain editable drafts people can accept, dismiss or undo.\n\nCarry context forward: connect interview practice to a selected role and present feedback as coaching, not a hiring prediction.\n\nKeep follow-through human: people control application stages and next actions.\n\nReduce fragmentation: each step builds on the last, from profile insight to role exploration and follow-up.",
+    "screens": [
+      {
+        "image": "//assets/careerai-home.jpg",
+        "alt": "CareerAI home and next steps",
+        "caption": "Home + next steps"
+      },
+      {
+        "image": "//assets/careerai-jobs.jpg",
+        "alt": "CareerAI job recommendations",
+        "caption": "Role recommendations"
+      },
+      {
+        "image": "//assets/careerai-cv-results.jpg",
+        "alt": "CareerAI CV analysis results",
+        "caption": "CV analysis"
+      }
+    ],
+    "prototypePath": "careerai-prototype.html",
+    "prototypeTitle": "Explore the MVP",
+    "prototypeIntro": "Choose a path from home and move through the actual exported product screens in your browser.",
+    "evidence": "The project file documents a competitive review, six semi-structured interviews, six synthesized themes and detailed mobile flows across onboarding, CV guidance, jobs, interview practice, applications and profile. This case study presents the research and design direction; the concept still needs validation. No launch, usability or impact metrics are claimed.",
+    "safetyNote": "Names, CV details, job listings, match explanations and interview feedback are illustrative. AI behavior is conceptual: the prototype does not process real CVs, recommend live roles or predict hiring outcomes."
   },
   {
-    "slug":"healthhub","title":"HealthHub","category":"Digital health · Care navigation","featuredOrder":2,"published":true,
-    "summary":"A connected care experience helping patients find clinicians, prepare for visits, complete consultations and keep follow-up guidance close.",
-    "heroHeadline":"A calmer path to care.","intro":"A patient-care experience concept that connects clinician discovery, appointment planning, visit preparation and follow-up in one clear journey.",
-    "role":"Lead product designer","responsibilities":"UX research · Product design · AI integration","scope":"46 designed screens","platform":"Mobile + desktop","status":"Product concept","banner":"/healthhub-banner.jpg",
-    "challenge":"Finding care can involve several disconnected decisions: who to see, how to book, what to share and how to prepare. The product work brings those steps into a patient journey with clear choices and care boundaries.\n\nThe designed scope includes a patient experience and a separate clinician workspace. The mobile patient screens move from home and care discovery through booking, preparation, virtual consultation and a clinician-authored visit summary.",
-    "approach":"The design links care discovery, appointment planning, preparation and follow-up. A separate clinician workspace extends the system across both sides of the visit.",
-    "priorities":"Make the next step legible: keep appointment options, timing and illustrative fees visible before the user proceeds.\n\nProtect patient agency: optional preparation prompts explain what sharing means and let people skip sensitive details.\n\nKeep care boundaries explicit: non-emergency guidance appears where it matters, and emergency care remains outside the product’s scope.\n\nExtend the system: the source includes reusable foundations and distinct patient and clinician flows, with 37 mobile and 9 desktop screens.",
-    "screens":[{"image":"/assets/healthhub-home.jpg","alt":"HealthHub patient home","caption":"Patient home"},{"image":"/assets/healthhub-find-care.jpg","alt":"HealthHub find care","caption":"Find care"},{"image":"/assets/healthhub-clinician-profile.jpg","alt":"HealthHub clinician profile","caption":"Clinician profile"}],
-    "prototypePath":"healthhub-prototype.html","prototypeTitle":"Try the prototype","prototypeIntro":"Follow the patient journey through discovery, booking, preparation, consultation and follow-up.",
-    "evidence":"Evie led product design, UX research and AI integration. Source artifacts document a 46-screen scope, prioritized MVP requirements and patient/clinician flows. They do not record research methods, participant details, validated findings, usability results, outcomes, team or timeline. AI integration is part of Evie’s role; a specific feature and its safeguards should be added from the source documentation before public claims are made.",
-    "safetyNote":"This is a product concept. It does not provide medical advice, book real appointments or replace a clinician or emergency service. Profiles, fees and appointment details shown in this concept are illustrative."
+    "slug": "healthhub",
+    "title": "HealthHub",
+    "category": "Digital health · Care navigation",
+    "featuredOrder": 2,
+    "published": true,
+    "summary": "A connected care journey that helps patients discover clinicians, prepare for visits and keep follow-up close, with a clinician workspace supporting the other side of care.",
+    "heroHeadline": "Make every step of care easier to follow.",
+    "intro": "HealthHub is a patient and clinician care experience spanning discovery, appointment planning, visit preparation, consultation and follow-up. I led product design, UX research and AI integration across a 46-screen concept for mobile and desktop.",
+    "role": "Lead product designer",
+    "responsibilities": "UX research · Product design · AI integration",
+    "scope": "46 designed screens",
+    "platform": "Mobile + desktop",
+    "status": "Product concept",
+    "banner": "//healthhub-banner.jpg",
+    "challenge": "Getting care involves more than booking an appointment. People need to compare options, understand what happens next, prepare relevant information and keep follow-up guidance accessible. Clinicians also need a clear workspace to support the visit.\n\nHealthHub connects these moments in a patient journey while giving clinicians a distinct desktop experience.",
+    "approach": "I led the product design, UX research and AI integration work, shaping the experience across patient and clinician needs. The delivered design scope includes 37 mobile screens and 9 desktop screens, supported by MVP requirements and separate patient and clinician flows.\n\nThe case study focuses on how the system organizes discovery, booking, preparation, consultation and follow-up. The available project materials do not document research methods or outcomes, so the story stays focused on the design work and scope.",
+    "priorities": "Help people understand choices before committing: keep timing, options and illustrative fees visible.\n\nMake preparation feel safe: explain optional prompts and let patients skip sensitive details.\n\nSet clear care boundaries: surface non-emergency guidance in context and direct emergencies outside the product.\n\nDesign for both sides of the visit: connect the mobile patient journey with a dedicated clinician workspace.\n\nBuild consistency across 46 screens: use shared foundations while respecting each role’s tasks.",
+    "screens": [
+      {
+        "image": "//assets/healthhub-home.jpg",
+        "alt": "HealthHub patient home",
+        "caption": "Patient home"
+      },
+      {
+        "image": "//assets/healthhub-find-care.jpg",
+        "alt": "HealthHub find care",
+        "caption": "Find care"
+      },
+      {
+        "image": "//assets/healthhub-clinician-profile.jpg",
+        "alt": "HealthHub clinician profile",
+        "caption": "Clinician profile"
+      }
+    ],
+    "prototypePath": "healthhub-prototype.html",
+    "prototypeTitle": "Try the prototype",
+    "prototypeIntro": "Follow the patient journey through discovery, booking, preparation, consultation and follow-up.",
+    "evidence": "The project artifacts document a 46-screen scope (37 mobile and 9 desktop), MVP requirements, and patient and clinician flows. They do not record research methods, participant details, validated findings, usability results, outcomes, team or timeline. AI integration is part of my role; the available materials do not substantiate a specific public-facing AI feature.",
+    "safetyNote": "This is a product concept. It does not provide medical advice, book real appointments or replace a clinician or emergency service. Profiles, fees and appointment details shown in this concept are illustrative."
   },
   {
-    "slug":"purrfect-pals","title":"Purrfect Pals","category":"Pet care · Companion app","featuredOrder":3,"published":true,
-    "summary":"A playful pet-care companion linking daily routines, vet discovery, rescue listings, pet profiles and everyday essentials.",
-    "heroHeadline":"Care, with a little purr-sonality.","intro":"A pet-care companion concept that brings everyday routines, trusted vet discovery, rescue listings, shopping and individual pet profiles into one friendly mobile experience.",
-    "role":"Lead product designer","responsibilities":"UX research · Product design · AI integration","scope":"End-to-end mobile MVP concept","platform":"Mobile app","status":"Concept prototype","banner":"/purrfect-pals-banner.jpg",
-    "challenge":"Pet care is made up of small, recurring decisions: remembering routines, finding help, keeping useful information close and discovering products or adoption opportunities. Purrfect Pals brings these needs into a single, warm companion.\n\nThe design gives the home screen a clear starting point through daily care progress and quick actions, then connects out to dedicated areas for vet help, shopping, community listings, routines and pet records.",
-    "approach":"As lead designer, Evie led UX research and product design, including the AI integration work. The product structure translates that discovery and end-to-end ownership into a connected set of mobile journeys, with a distinctive playful visual voice.\n\nThe case study focuses on the designed flows and illustrative prototype interactions. It makes no measured validation or product-impact claims beyond what the project materials support.",
-    "priorities":"Keep the next step visible: a daily care summary and routines make recurring tasks easy to find.\n\nMake care details personal: individual pet profiles provide a home for companion-specific information.\n\nSet appropriate expectations: vet screens explain that the concept is not a diagnostic service, while sample listings and product information are identified as illustrative.\n\nLet personality help the product feel approachable: bright pastel surfaces, friendly language and pet imagery bring warmth without hiding key information.",
-    "screens":[{"image":"/assets/purrfect-home.jpg","alt":"Purrfect Pals home and daily care summary","caption":"Daily care home"},{"image":"/assets/purrfect-vet.jpg","alt":"Purrfect Pals sample vet finder","caption":"Vet discovery"},{"image":"/assets/purrfect-community.jpg","alt":"Purrfect Pals rescue community","caption":"Rescue community"}],
-    "prototypePath":"purrfect-prototype.html","prototypeTitle":"Explore the MVP","prototypeIntro":"Move between all six product areas using the highlighted targets or the screen map. The prototype runs here in your browser.",
-    "evidence":"The public prototype uses actual exported screens from the product file. Pet names, clinic listings, product details and related content are examples. The case study avoids claiming research outcomes, AI functionality or adoption impact that are not established in the current source materials.",
-    "safetyNote":"The concept does not provide veterinary advice or live clinic availability. For urgent animal health concerns, contact a veterinary professional directly."
+    "slug": "purrfect-pals",
+    "title": "Purrfect Pals",
+    "category": "Pet care · Companion app",
+    "featuredOrder": 3,
+    "published": true,
+    "summary": "A bright pet-care companion for daily routines, vet discovery, rescue stories and the little details that make every pet their own.",
+    "heroHeadline": "Big care energy for very good pets.",
+    "intro": "Purrfect Pals brings everyday pet care into one cheerful mobile companion: routines, vet discovery, rescue listings, shopping and individual pet profiles. I led the UX research, product design and AI integration, shaping a playful product around practical care journeys.",
+    "role": "Lead product designer",
+    "responsibilities": "UX research · Product design · AI integration",
+    "scope": "End-to-end mobile MVP concept",
+    "platform": "Mobile app",
+    "status": "Concept prototype",
+    "banner": "//purrfect-pals-banner.jpg",
+    "challenge": "Pet care is full of small things worth remembering: routines, useful records, finding a vet, discovering adoption opportunities and choosing everyday essentials. When each lives somewhere different, it takes extra effort to keep a pet’s care on track.\n\nPurrfect Pals gives those needs a friendly home, with a daily care starting point and dedicated spaces for help, community, routines, shopping and pet profiles.",
+    "approach": "I led UX research, product design and AI integration, shaping a connected set of mobile journeys with a bold, playful visual voice. The product structure moves from the daily care home into six areas: home, vet finder, rescue community, routines, shop and profile.\n\nThe prototype demonstrates the designed screens and navigation. The available materials do not establish research outcomes, AI functionality or product impact, so the case study stays focused on the experience and its craft.",
+    "priorities": "Make daily care feel doable: surface routines and quick actions from the home screen.\n\nGive every pet their own space: keep companion-specific details within individual profiles.\n\nPair personality with clarity: bright color, friendly language and pet imagery add warmth while keeping tasks easy to find.\n\nSet sensible expectations: vet content supports discovery, not diagnosis; sample listings and products are clearly illustrative.\n\nConnect the whole care loop: move smoothly between routines, professional help, community and essentials.",
+    "screens": [
+      {
+        "image": "//assets/purrfect-home.jpg",
+        "alt": "Purrfect Pals home and daily care summary",
+        "caption": "Daily care home"
+      },
+      {
+        "image": "//assets/purrfect-vet.jpg",
+        "alt": "Purrfect Pals sample vet finder",
+        "caption": "Vet discovery"
+      },
+      {
+        "image": "//assets/purrfect-community.jpg",
+        "alt": "Purrfect Pals rescue community",
+        "caption": "Rescue community"
+      }
+    ],
+    "prototypePath": "purrfect-prototype.html",
+    "prototypeTitle": "Explore the MVP",
+    "prototypeIntro": "Move between all six product areas using the highlighted targets or the screen map. The prototype runs here in your browser.",
+    "evidence": "The product file includes exported screens across six areas: home, vet finder, rescue community, routines, shop and profile. The browser prototype demonstrates these designed flows. The current source does not establish research methods or outcomes, a working AI feature, adoption impact or product performance metrics.",
+    "safetyNote": "Clinic listings and product details are illustrative; the concept does not provide veterinary advice or live clinic availability. For urgent animal health concerns, contact a veterinary professional."
   },
   {
-    "slug":"panacea","title":"Panacea","category":"Food safety · Restaurant discovery","featuredOrder":4,"published":true,
-    "summary":"A restaurant discovery experience that helps diners compare hygiene information, understand ratings and make more informed choices.",
-    "heroHeadline":"Good food, better signals.","intro":"A mobile concept for finding nearby places, understanding community-reported food-safety signals and sharing fair, useful visit reports.",
-    "role":"Lead product designer","responsibilities":"UX research · Product design · AI integration","scope":"Five core screens","platform":"Mobile app concept","status":"Product concept","banner":"/panacea-banner.jpg",
-    "challenge":"The original brief centered on an information gap: people often make food choices without a clear, practical way to understand local hygiene conditions. Panacea explores a community layer that can help people compare signals without presenting them as official certification.\n\nThe concept brings nearby discovery, venue details, recent reports, a structured review and a short food-safety guide into one mobile experience.",
-    "approach":"Evie led product design, UX research and AI integration. The available source supports the information-gap brief, two proto-personas, research questions and a five-screen concept. It does not document research methods, participant counts, validated findings, usability results, launch outcomes or metrics.",
-    "priorities":"Show context with every signal: make recency and report counts visible so people can judge what they are seeing.\n\nKeep community reports in their lane: ratings are subjective signals, not verified inspections or official hygiene scores.\n\nSupport fair contributions: ask about a visit date and specific observations, with moderation and privacy guidance.\n\nMake health education useful: keep food-safety guidance short, sourced and non-diagnostic.",
-    "screens":[{"image":"/assets/panacea-home.jpg","alt":"Panacea explore screen","caption":"Explore"},{"image":"/assets/panacea-search.jpg","alt":"Panacea restaurant search screen","caption":"Search + filters"},{"image":"/assets/panacea-restaurant-detail.jpg","alt":"Panacea restaurant detail screen","caption":"Venue details"}],
-    "prototypePath":"panacea-prototype.html","prototypeTitle":"Try the prototype","prototypeIntro":"Explore nearby places, compare a sample venue, share a report for moderation and open the food-safety guide.",
-    "evidence":"The available source supports the information-gap brief, two proto-personas, research questions and a five-screen concept. No research methods, participant counts, validated findings, usability results, launch outcomes or metrics are claimed. No specific AI feature appears in the available screens, so its behavior and safeguards need the original documentation before public claims are made.",
-    "safetyNote":"Panacea helps people interpret community reports. It does not certify food venues, replace inspections or provide diagnosis or treatment. Sample venues, reviews and ratings are illustrative."
+    "slug": "panacea",
+    "title": "Panacea",
+    "category": "Food safety · Restaurant discovery",
+    "featuredOrder": 4,
+    "published": true,
+    "summary": "A restaurant-discovery concept that helps diners read community food-safety signals in context and make more informed choices.",
+    "heroHeadline": "Give diners clearer signals about where to eat.",
+    "intro": "Panacea explores how restaurant discovery can make community-reported food-safety information easier to interpret. I led UX research, product design and AI integration, translating an information-gap brief into a focused five-screen mobile concept.",
+    "role": "Lead product designer",
+    "responsibilities": "UX research · Product design · AI integration",
+    "scope": "Five core screens",
+    "platform": "Mobile app concept",
+    "status": "Product concept",
+    "banner": "//panacea-banner.jpg",
+    "challenge": "People make everyday food choices without a clear, practical way to understand local hygiene conditions. Community reports could add useful context, but only if diners can tell what those reports mean and what they do not mean.\n\nPanacea connects nearby discovery, venue details, recent reports, structured feedback and concise food-safety guidance in one mobile experience.",
+    "approach": "I led UX research, product design and AI integration. The available project materials include the information-gap brief, two proto-personas, research questions and a five-screen concept. I used that foundation to shape an experience around discovery, comparison and fair community contributions.\n\nThe source does not document research methods, participant counts, validated findings, usability results or outcomes, so this case study presents the product direction without implying validation or launch impact.",
+    "priorities": "Put reports in context: show recency and volume so diners can judge how much information is available.\n\nBe clear about what ratings mean: community feedback is subjective and is not an official inspection or hygiene certification.\n\nEncourage useful, fair contributions: structure reports around visit timing and specific observations.\n\nMake food-safety guidance practical: offer concise educational information without diagnosing or replacing public-health advice.\n\nKeep the MVP focused: support the core path from finding a venue to understanding signals and sharing feedback.",
+    "screens": [
+      {
+        "image": "//assets/panacea-home.jpg",
+        "alt": "Panacea explore screen",
+        "caption": "Explore"
+      },
+      {
+        "image": "//assets/panacea-search.jpg",
+        "alt": "Panacea restaurant search screen",
+        "caption": "Search + filters"
+      },
+      {
+        "image": "//assets/panacea-restaurant-detail.jpg",
+        "alt": "Panacea restaurant detail screen",
+        "caption": "Venue details"
+      }
+    ],
+    "prototypePath": "panacea-prototype.html",
+    "prototypeTitle": "Try the prototype",
+    "prototypeIntro": "Explore nearby places, compare a sample venue, share a report for moderation and open the food-safety guide.",
+    "evidence": "The project materials support an information-gap brief, two proto-personas, research questions and a five-screen concept. They do not document research methods, participant counts, validated findings, usability results, launch outcomes or metrics. AI integration is part of my role; the available screens do not establish a specific AI feature or its safeguards.",
+    "safetyNote": "Panacea helps people interpret community reports; it does not certify venues, replace official inspections or provide medical advice. Sample venues, reviews and ratings are illustrative."
   }
 ]
