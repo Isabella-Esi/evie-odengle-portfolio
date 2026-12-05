@@ -95,7 +95,7 @@
     "scope": "End-to-end mobile MVP concept",
     "platform": "Mobile app",
     "status": "Concept prototype",
-    "banner": "/purrfect-pals-banner.jpg",
+    "banner": "/assets/purrfect-pals-banner-clean.svg",
     "challenge": "Pet care is full of small things worth remembering: routines, useful records, finding a vet, discovering adoption opportunities and choosing everyday essentials. When each lives somewhere different, it takes extra effort to keep a pet’s care on track.\n\nPurrfect Pals gives those needs a friendly home, with a daily care starting point and dedicated spaces for help, community, routines, shopping and pet profiles.",
     "approach": "I led UX research, product design and AI integration, shaping a connected set of mobile journeys with a bold, playful visual voice. The product structure moves from the daily care home into six areas: home, vet finder, rescue community, routines, shop and profile.\n\nThe prototype demonstrates the designed screens and navigation. The available materials do not establish research outcomes, AI functionality or product impact, so the case study stays focused on the experience and its craft.",
     "priorities": "Make daily care feel doable: surface routines and quick actions from the home screen.\n\nGive every pet their own space: keep companion-specific details within individual profiles.\n\nPair personality with clarity: bright color, friendly language and pet imagery add warmth while keeping tasks easy to find.\n\nSet sensible expectations: vet content supports discovery, not diagnosis; sample listings and products are clearly illustrative.\n\nConnect the whole care loop: move smoothly between routines, professional help, community and essentials.",
