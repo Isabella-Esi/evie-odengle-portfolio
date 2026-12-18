@@ -1,6 +1,11 @@
 (() => {
   const esc = value => String(value || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-  const safeAsset = value => /^(\/assets\/|\/)[\w./%?&=#-]+$/.test(value || "") || /^https:\/\//i.test(value || "") ? value : "";
+  const safeAsset = value => {
+    if (typeof value !== "string") return "";
+    if (/^https:\/\//i.test(value)) return value;
+    const path = value.replace(/^\/(?!\/)/, "");
+    return /^[\w.-]+(?:\/[\w.%?&=#-]+)*$/.test(path) && !path.split("/").includes("..") ? path : "";
+  };
   const paragraphs = value => String(value || "").split(/\n\s*\n/).filter(Boolean).map(part => {
     const colon = part.indexOf(":");
     if (colon > 0 && colon < 55) return `<p><strong>${esc(part.slice(0,colon))}:</strong>${esc(part.slice(colon + 1))}</p>`;
