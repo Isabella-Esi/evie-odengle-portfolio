@@ -1,6 +1,11 @@
 (() => {
   const esc = (value = "") => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-  const safeImage = value => /^(\/assets\/|\/)[\w./%?&=#-]+$/.test(value || "") || /^https:\/\//i.test(value || "") ? value : "";
+  const safeImage = value => {
+    if (typeof value !== "string") return "";
+    if (/^https:\/\//i.test(value)) return value;
+    const path = value.replace(/^\/(?!\/)/, "");
+    return /^[\w.-]+(?:\/[\w.%?&=#-]+)*$/.test(path) && !path.split("/").includes("..") ? path : "";
+  };
   const loadProjects = async () => {
     const response = await fetch("content/projects.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("Portfolio projects could not be loaded.");
